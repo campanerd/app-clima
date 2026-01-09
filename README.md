@@ -15,9 +15,9 @@ O sistema consome dados da **API OpenWeatherMap**, calcula corretamente o **fuso
 -  Hora e data locais da cidade pesquisada
 -  Identificação de país e continente
 -  Alteração automática do fundo conforme o horário:
-  - 🌅 Manhã
-  - ☀️ Tarde
-  - 🌙 Noite
+    - 🌅 Manhã
+    - ☀️ Tarde
+    - 🌙 Noite
 -  Ícones dinâmicos (sol / lua)
 -  Tratamento de erro para cidades inválidas
 
